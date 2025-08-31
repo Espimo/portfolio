@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio Trailer</title>
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Mono:wght@400;700&family=Roboto:wght@400;700&display=swap');
+
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Roboto', sans-serif;
+        background: linear-gradient(to bottom, #000000, #111111);
+        color: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 900px;
+        background: rgba(20,20,20,0.95);
+        border-radius: 15px;
+        padding: 50px 40px;
+        box-shadow: 0 0 50px rgba(0,0,0,0.8);
+        animation: fadeIn 1.5s ease-in;
+    }
+
+    h1 {
+        font-family: 'Anton', sans-serif;
+        font-size: 2.8rem;
+        margin-bottom: 25px;
+        color: #e50914;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    p {
+        font-size: 1.2rem;
+        line-height: 1.7;
+        margin: 18px 0;
+    }
+
+    .highlight {
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+    .funline {
+        font-style: italic;
+        font-size: 1.15rem;
+        color: #ffffff; /* todo en blanco excepto el span */
+    }
+
+    .funline span {
+        color: #ffa500; /* solo el texto dentro del span en naranja */
+    }
+
+    .spoiler {
+        font-weight: bold;
+        color: #ffffff;
+    }
+
+    .popculture {
+        font-weight: bold;
+        color: #00ffcc;
+    }
+
+    .emojis {
+        font-size: 1.3rem;
+        margin: 15px 0;
+    }
+
+    .contact {
+        color: #e50914;
+        font-weight: bold;
+        font-size: 1.2rem;
+        margin-top: 30px;
+    }
+
+    .contact-info {
+        margin-top: 10px;
+        font-size: 1.1rem;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(30px);}
+        to { opacity: 1; transform: translateY(0);}
+    }
+
+    @media (max-width: 500px){
+        h1 { font-size: 2rem; }
+        p { font-size: 1rem; }
+        .contact { font-size: 1rem; }
+        .contact-info { font-size: 0.95rem; }
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>🎬 ¿De verdad pensabas ver todo mi portfolio gratis con un clic?</h1>
+    <p>Lo bueno no es gratis y esto se disfruta en <span class="highlight">4K</span>.</p>
+    <p class="funline"><span>Pero en la entrevista…</span> ¡uy! ¡perdón que me salgo del papel! Quería decir que si quieres, te enseño el tráiler y te cuento de qué va la peli durante <span class="highlight">30 minutos</span>.</p>
+    <p><span class="spoiler">Spoiler:</span> hay dashboards que <span class="popculture">El Lobo de Wall Street</span> no vio venir, autos con matices que ni <span class="popculture">Toretto de Fast & Furious</span> sabe conducir, y más <span class="highlight">impacto real que Rocky Balboa</span>.</p>
+    <p class="emojis">🍿 dashboards · 🎮 automatizaciones · ⚡ impacto empresarial real</p>
+    <p>Si el tráiler te convence y quieres ver la peli completa, <span class="highlight">no te pido tarjeta de crédito</span>, ni te voy a mandar spam. Es fácil: me contratas y listo. Venga va, dale al play</p>
+    <div class="contact">📩 Contáctame</div>
+    <div class="contact-info">crisespimo@gmail.com | 📞 +34 671 993 311</div>
+</div>
+</body>
+</html>
